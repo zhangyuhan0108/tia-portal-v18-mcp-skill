@@ -4,6 +4,16 @@
 
 > 所有 XML 模板与写法都来自真实 TIA Portal V18 工程的导入 / 编译 / 回读验证，不是纸面规范。
 
+## 仓库与克隆
+
+- GitHub：<https://github.com/zhangyuhan0108/tia-portal-v18-mcp-skill>
+- Release 附件：`tia-portal-v18.zip`（v0.1.0，可下载后直接作为 Skill 导入）
+
+```bash
+git clone https://github.com/zhangyuhan0108/tia-portal-v18-mcp-skill.git
+cd tia-portal-v18-mcp-skill
+```
+
 ## 仓库内容
 
 ```

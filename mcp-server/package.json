@@ -1,0 +1,27 @@
+{
+  "name": "tia-portal-v18-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Siemens TIA Portal V18 (Openness engineering + S7 online data)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "tia-portal-v18-mcp": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "npm run build && node dist/index.js",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

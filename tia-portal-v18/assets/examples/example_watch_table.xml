@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V18" />
+  <SW.WatchAndForceTables.PlcWatchTable ID="0">
+    <AttributeList>
+      <Name>DemoWatch</Name>
+    </AttributeList>
+    <ObjectList>
+      <SW.WatchAndForceTables.PlcWatchTableEntry ID="1" CompositionName="Entries">
+        <AttributeList>
+          <Address>rSpeed</Address>
+          <DisplayFormat>Float</DisplayFormat>
+          <ModifyTrigger>OnceOnlyAtStart</ModifyTrigger>
+          <ModifyValue>1500.0</ModifyValue>
+          <MonitorTrigger>Permanent</MonitorTrigger>
+          <Name>rSpeed</Name>
+        </AttributeList>
+      </SW.WatchAndForceTables.PlcWatchTableEntry>
+      <SW.WatchAndForceTables.PlcWatchTableEntry ID="2" CompositionName="Entries">
+        <AttributeList>
+          <Address>MotorRun</Address>
+          <DisplayFormat>Bool</DisplayFormat>
+          <MonitorTrigger>Permanent</MonitorTrigger>
+          <Name>MotorRun</Name>
+        </AttributeList>
+      </SW.WatchAndForceTables.PlcWatchTableEntry>
+    </ObjectList>
+  </SW.WatchAndForceTables.PlcWatchTable>
+</Document>
